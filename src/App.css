@@ -1,0 +1,66 @@
+
+.boxContainer{
+    /* border: 2px solid red; */
+    background: linear-gradient(to bottom right, black, rgb(81, 80, 80));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    height: 97vh;
+    width: 98.7vw;
+}
+.wordBoxes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.box{
+    height: 50px;
+    width: 50px;
+    border: 0px solid blue;
+    border-radius: 15px;
+    font-size: 35px;
+    font-weight: bolder;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.btn{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 30px;
+    padding-right: 30px;
+    border: 0px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all ease-in-out 0.3s;
+}
+
+.btn:hover{
+    transform: scale(1.09);
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+}
+
+.winmsg{
+    background-color: green;
+    width: 30vh;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    display: none;
+}
+
+.correct{
+    font-size: 20px;
+    display: none;
+    color: white;
+}
